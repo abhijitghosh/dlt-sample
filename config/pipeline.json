@@ -1,0 +1,15 @@
+{
+  "name": "banking-medallion-pipeline",
+  "storage": "/mnt/pipelines/banking",
+  "configuration": {
+    "raw_path": "/mnt/mock_raw/banking"
+  },
+  "libraries": [
+    {"file": {"path": "dlt/bronze.py"}},
+    {"file": {"path": "dlt/silver.py"}},
+    {"file": {"path": "dlt/gold.py"}}
+  ],
+  "target": "banking_analytics",
+  "continuous": false,
+  "development": true
+}
